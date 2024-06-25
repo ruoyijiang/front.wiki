@@ -14,4 +14,4 @@ Welcome to the front wiki!
 
 
 
-[Expectations](WikiPageURL)
+[Expectations](https://github.com/ruoyijiang/front/wiki/General-Overview-of-Training-and-ACGME-Core-Competencies)
